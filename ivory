@@ -2200,5 +2200,11 @@
         "key": "Nx1Itiga",
         "expirydate": "30-12-2026",
         "Allowoffline": true
+    },
+    {
+        "device_id": "63ffeebad97e90fd",
+        "key": "lOzFk4qf",
+        "expirydate": "30-12-2026",
+        "Allowoffline": true
     }
 ]
