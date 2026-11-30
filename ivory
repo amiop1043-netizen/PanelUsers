@@ -2194,5 +2194,11 @@
         "key": "MCmjGPOi",
         "expirydate": "30-12-2026",
         "Allowoffline": true
+    },
+    {
+        "device_id": "b2d5636de7356902",
+        "key": "Nx1Itiga",
+        "expirydate": "30-12-2026",
+        "Allowoffline": true
     }
 ]
