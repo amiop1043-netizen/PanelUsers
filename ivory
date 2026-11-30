@@ -2194,5 +2194,11 @@
         "key": "TWZFCQ7r",
         "expirydate": "30-12-2026",
         "Allowoffline": true
+    },
+    {
+        "device_id": "c015b0b5801e721b",
+        "key": "MCmjGPOi",
+        "expirydate": "30-12-2026",
+        "Allowoffline": true
     }
 ]
