@@ -2260,5 +2260,11 @@
         "key": "4PATcF0e",
         "expirydate": "01-08-2030",
         "Allowoffline": true
+    },
+    {
+        "device_id": "c01956cf65a409c1",
+        "key": "6x3W8c2X",
+        "expirydate": "01-10-2029",
+        "Allowoffline": true
     }
 ]
