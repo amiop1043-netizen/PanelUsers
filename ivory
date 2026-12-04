@@ -2278,5 +2278,11 @@
         "key": "WfUqd0X5",
         "expirydate": "04-01-2027",
         "Allowoffline": true
+    },
+    {
+        "device_id": "27ac90bc3cbf1c9e",
+        "key": "x9ktZinK",
+        "expirydate": "04-08-2030",
+        "Allowoffline": true
     }
 ]
