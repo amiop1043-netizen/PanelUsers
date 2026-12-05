@@ -2290,5 +2290,11 @@
         "key": "cMjDmhJP",
         "expirydate": "04-01-2027",
         "Allowoffline": true
+    },
+    {
+        "device_id": "ca333ba581b68340",
+        "key": "v6qsauIt",
+        "expirydate": "05-08-2030",
+        "Allowoffline": true
     }
 ]
